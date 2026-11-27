@@ -1,5 +1,5 @@
 import FooterMap from "./Footermap";
-import { FaGithub, FaLinkedin,FaTwitter,FaInstagram,  FaFacebook,  FaDownload,} from "react-icons/fa";
+import { FaGithub, FaLinkedin,FaInstagram,  FaFacebook,} from "react-icons/fa";
 
 const Footer = () => {
   return (
