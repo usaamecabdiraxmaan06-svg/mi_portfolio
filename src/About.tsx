@@ -4,7 +4,6 @@ import {
   FaInstagram,
   FaFacebook,
 } from "react-icons/fa";
-import { FaX } from "react-icons/fa6";
 import profile1 from "./assets/images/profile1.jpeg";  
 
 const About = () => {
